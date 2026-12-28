@@ -1,2 +1,8 @@
-# DevOps Practice Lab
-This repository is for practicing git and github tasks
+
+## Login Error Fix
+
+This update addresses Issue #1.
+
+- Improved login error documentation.
+- Added login troubleshooting information.
+
